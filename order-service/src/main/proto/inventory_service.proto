@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package inventory;
+
+import "google/protobuf/empty.proto";
+
+option java_multiple_files = true;
+option java_package = "com.microservice.inventory_service.grpc";
+option java_outer_classname = "InventoryServiceProto";
+
+// gRPC InventoryGrpcService
+service InventoryService {
+  rpc CheckAndUpdateInventory (InventoryRequest) returns (google.protobuf.Empty);
+}
+
+// Request message (list of SKU codes)
+message InventoryRequest {
+  map<string, int32> sku_code_and_quantity = 1;
+}
+

@@ -1,0 +1,5 @@
+GRPC localhost:9090/inventory.InventoryService/CheckAndUpdateInventory
+
+{
+  "skuCodes": ["iphone_13"]
+}
